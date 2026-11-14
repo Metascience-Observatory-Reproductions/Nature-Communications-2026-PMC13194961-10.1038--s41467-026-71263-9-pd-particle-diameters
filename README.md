@@ -18,7 +18,7 @@ Source Data file `41467_2026_71263_MOESM5_ESM.xlsx`, sheet `Fig. 1c` (kept in `s
 
 What the paper says (Results, "Catalyst design, electrode synthesis, and characterization"):
 
-- "Scanning transmission electron microscopy (STEM; Fig. 1c) imaging confirmed the presence of Pd nanoparticles (NPs) embedded in the TiO2 matrix … The average diameter of Pd NPs is 11.6 nm."
+- "Scanning transmission electron microscopy (STEM; Fig. 1c) imaging confirmed the presence of Pd nanoparticles (NPs)" and, two sentences later, "The average diameter of Pd NPs is 11.6 nm."
 - Fig. 1 legend: "c STEM image, electron diffraction pattern, and Pd particle size distribution of Pd-TiO2 catalyst powders."
 - Figure 1c itself (PDF, page 3) carries the label "D = 11.60 ± 5.48 (nm)" and "(n = 50)" above a histogram of "Number of particles" against "D (nm)".
 - Methods: "STEM images were performed using a Cs-Corrected Jeol 2100FC Microscopy operating at 200 kV." The Methods do not describe how diameters were measured.
