@@ -12,6 +12,10 @@
 Guan, Y., Jain, A., Xu, X., Meese, A. F., Yan, Y., Kim, J.-H., Muhich, C., Yang, Y. "Photo-electrochemical reduction of PFAS in complex water matrices." *Nature Communications* 17, article 4550 (2026).
 DOI: [10.1038/s41467-026-71263-9](https://doi.org/10.1038/s41467-026-71263-9) · Europe PMC: [PMC13194961](https://europepmc.org/article/PMC/PMC13194961)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Source Data file `41467_2026_71263_MOESM5_ESM.xlsx`, sheet `Fig. 1c` (kept in `sources/`, not redistributed; transcribed in full to `Nature-Communications-2026-PMC13194961-10.1038--s41467-026-71263-9-pd-particle-diameters.csv`). It has three columns: "Particle Diameter (nm)" (50 values, B3:B52), "Bin Center" (0, 4, …, 24) and "Number of particles" (1, 7, 14, 11, 9, 7, 1).
@@ -160,7 +164,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This material is based upon work supported by the National Alliance for Water Innovation (NAWI), funded by the U.S. Department of Energy, Office of Energy Efficiency and Renewable Energy (EERE), Advanced Manufacturing Office, under Funding Opportunity Announcement Number DE-FOA-0001905 (Y.Yang, C.M., Y.G., A.J., and Y. Yan). The views expressed herein do not necessarily represent the views of the U.S. Department of Energy or the United States Government. X.X. acknowledges the support of the New York State Center of Excellence Healthy Water Solutions under project number C240175. Opinions, results, findings, and/or interpretations of data contained therein are the responsibility of the co-authors and do not necessarily represent the opinions, interpretations, or policy of the New York State. This work was also supported by the Environmental Security Technology Certification Program (ESTCP) under project number ER24-8922 (Y. Yang)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
