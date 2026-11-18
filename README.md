@@ -91,7 +91,7 @@ Built from `compare.csv` (the full 31 rows are there; generated values are shown
 
 - The authors' original STEM measurement files, and the Transparent Peer Review file, were not examined.
 - No earlier version (thesis, preprint) of the work was searched for in this reproduction.
-- Other sheets of the workbook: the screen run recorded 76 sequences tested and one finding (`screen/run_meta.json`); no further sheet was examined by hand.
+- Other sheets of the workbook: the screen run recorded 76 sequences tested and one finding (the screen's run record); no further sheet was examined by hand.
 
 ## Status
 
